@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "phoenixqdc"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: mastercol.qmd
+        text: The Master Collection
+      - href: tenth_vol1.qmd
+        text: 10th Anniversary EP
+
+format:
+  html:
+    theme:
+      - flatly
+      - custom.scss
+    css: styles.css
+    toc: true
+    page-layout: full
+    smooth-scroll: true
+
+editor: visual
+
