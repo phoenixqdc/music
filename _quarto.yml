@@ -10,8 +10,8 @@ website:
         text: Home
       - href: mastercol.qmd
         text: The Master Collection
-      - href: tenth_vol1.qmd
-        text: 10th Anniversary EP
+#      - href: tenth_vol1.qmd
+#        text: 10th Anniversary EP
 
 format:
   html:

@@ -44,11 +44,12 @@ Truthfully, there was no meticulous planning that went into the medley. I had or
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
-Although Soar is the first theme to appear on this album, it was not the first to ever be written. However, it was definitely the first where I thought a bit more about its purpose and structure. The idea of a 'guild anime OP' was always one that I was drawn to, and Soar was my first genuine attempt at it.
+Although Soar is the first theme to appear on this album, it was not the first to ever be written (including themes that are not included here, it was actually the 10th or so). However, it was the first theme that was written as an ‘opening’ theme for Quindecim as a whole - the idea being that if Quindi were an anime, this would be the opening track. As you’ll see throughout this album, this is a trend I have kept up over the years and Soar was my first genuine crack at it.
 
-Soar was inspired by the first two Attack on Titan themes, and there are little things in Soar that are taken from both of these songs. Given that the guild originally started on AoTTG it made sense for me to model this off the two themes from the original series. I was particularly inspired by specific covers of these two songs as opposed to the originals.
+Soar was heavily inspired by the first two Attack on Titan opening themes, and there are little things in Soar that are taken from both of these songs. Given that the guild originally started on the Attack on Titan Tribute Game (AoTTG), to me it made sense to model Soar off the themes from the original series - including very niche covers of said tracks.
 
-It'll be immediately obvious that Soar does not have any lyrics, and neither do any of the other tracks on this album. This is mainly because I am a shit lyricist and an even worse singer, so I have never been able to add lyrics to anything I have written. In a way though, I think writing with no lyrics kind of worked well as it allowed me to focus on the more musical side of things.
+It’ll be immediately obvious that Soar does not have any lyrics, and neither do any of the other tracks on this album. This is mainly because I’m a shit lyricist and an even worse singer, so I’ve never been able to add lyrics to anything I have written. In a way though, I think not writing lyrics kind of worked well as it allowed me to focus on actually making the music sound workable. 
+
 :::
 ::::
 :::: {.column width="10%"}
@@ -68,11 +69,12 @@ It'll be immediately obvious that Soar does not have any lyrics, and neither do 
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
-Skybound was the first 'ending theme' that I wrote. As a deliberate counterpart to Soar, I spent a bit of time thinking about how this piece should sound with reference to the original. Just like I did for Soar, I ended up thinking about and listening to a lot of anime openings and endings to get an idea of what to write. I have a feeling that my own reflections on the other OPs/EDs will come back to this time and time again.
+*Skybound* was the first ‘ending theme’ that I wrote, and thus a deliberate counterpart to *Soar*. Just like I did for *Soar*, I ended up thinking about and listening to a lot of anime openings and endings to get an idea of what to write for this one. *Skybound* drew from Clannad in particular (a show which I had been binging at the time), which is why it is generally a softer track than *Soar*.
 
-The OPs for some anime series are so good that the EDs pale in comparison (Attack on Titan; Ancient Magus' Bride S1; Promised Neverland S1; FMA:B OP1); in other cases, the EDs vastly outshine the OPs (Bakemonogatari; Clannad); and in others still, both the OPs and EDs are equally excellent (Oshi no Ko S1; Your Lie in April; Death Parade). I wanted to write OPs and EDs in the latter way, i.e. they complement each other equally as much as possible.
+The OPs for some anime series are so good that the EDs pale in comparison (Attack on Titan; Ancient Magus’ Bride S1; Promised Neverland S1; FMA:B OP1); in other cases, the EDs vastly outshine the OPs (Bakemonogatari; Clannad); and in others still, both the OPs and EDs are equally excellent (Oshi no Ko S1; Your Lie in April; Death Parade; Demon Slayer S1). I wanted to write OPs and EDs in the latter way, i.e. they complement each other equally as much as possible. 
 
-In hindsight, I'm not really sure whether Soar and Skybound achieved this to their full potential, but I mention this because Skybound was explicitly written with this goal in mind. I'm not sure I can really recall what the exact inspirations were anymore, but if I listen to it and reflect on where I was at the time I get a distinct Clannad vibe to it.
+In hindsight, I’m not really sure whether *Soar* and *Skybound* really achieved this goal. I have the benefit of hindsight from having spent 10 years cranking out garbage, so perhaps I shouldn’t judge these early works too harshly. 
+
 :::
 ::::
 :::: {.column width="10%"}
@@ -92,13 +94,13 @@ In hindsight, I'm not really sure whether Soar and Skybound achieved this to the
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
-Raining Fury I was definitely a product of its time, in a good way. It was actually inspired by the way Chell superbanned people from AoTTG servers, which reminded me of the infamous navy seal copypasta - in particular, this line came to mind:
+*Raining Fury I* was a product of its time, in a good way. It was actually inspired by the way Chell superbanned people from Quindi AoTTG servers, which more often than not involved a Pulp Fiction-esque condemnation. That in turn reminded me of the infamous navy seal copypasta - in particular, this line came to mind:
 
-". But you couldn't, you didn't, and now you're paying the price, you goddamn idiot. I will shit fury all over you and you will drown in it. You're fucking dead, kiddo."
+“... But you couldn’t, you didn’t, and now you’re paying the price, you goddamn idiot. I will shit fury all over you and you will drown in it. You’re fucking dead, kiddo.”
 
-The word 'fury' stuck in mind, and thus, the name of Raining Fury came to mind. Other work-in-progress names included Fire and Brimstone and Raising Hell, but none of them really fit until I witnessed Chell enacting her fury in real time.
+The word ‘fury’ stuck in my mind, and thus, the name of *Raining Fury* came to be. Other work-in-progress names included Fire and Brimstone and Raising Hell, but nothing I came up really fit until I witnessed Chell enacting her verbal fury on some poor soul on AoTTG in real time.
+Maybe a fun little aside - I derived many of the early themes’ basic melodic and rhythmic ideas from pieces I had written previously (before Quindi existed, e.g. high school compositions) by taking basic sections and crafting entirely new pieces out of them. *Raining Fury* in its entirety came to me as I was listening through its progenitor work while making myself lunch one weekend. 
 
-In the early days, I derived many of the themes' basic melodic and rhythm ideas from pieces I had written previously (outside of Quindi, mainly for school), and crafted entirely new pieces out of them. Raining Fury in its entirety came to me as I was listening through its progenitor work while making myself lunch one weekend. 
 :::
 ::::
 :::: {.column width="10%"}
@@ -119,7 +121,8 @@ In the early days, I derived many of the themes' basic melodic and rhythm ideas 
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 I have always struggled to write themes for myself. After all, even in the early days of Quindi my entire body of work was around writing for other people. Even now it feels philosophical to ponder: how does an artist dedicated to capturing others suddenly capture themselves? I've never been smart enough to engage in these thought experiments so even now I don't have any profound solutions.
-	I was particularly inspired by the AoT soundtrack at the time, as well as the Ace Attorney soundtrack. Both of these sources of influence found their way into my writing of this piece. At a broader level, I don't think Ascension is epic or badass in any sense of either of those words. To write something cool for myself felt like nothing but a disservice. 
+
+I was particularly inspired by the AoT soundtrack at the time, as well as the Ace Attorney soundtrack. Both of these sources of influence found their way into my writing of this piece. At a broader level, I don't think Ascension is epic or badass in any sense of either of those words. To write something cool for myself felt like nothing but a disservice. 
 
 :::
 ::::
