@@ -3,15 +3,15 @@ project:
   output-dir: docs
 
 website:
-  title: "phoenixqdc"
+  title: "phoenix"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - href: mastercol.qmd
         text: The Master Collection
-#      - href: tenth_vol1.qmd
-#        text: 10th Anniversary EP
+      - href: tenth_vol1.qmd
+        text: 10th Anniversary EP
 
 format:
   html:

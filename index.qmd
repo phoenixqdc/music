@@ -14,8 +14,7 @@ Click on an album cover to learn more about each one.
 :::
 
 ::: {.column width="30%"}
-![](img/10thAnn_logo.png)
-Coming soon!
+[![](img/10thAnn_logo.png)](tenth_vol1.qmd)
 :::
 
 ::: {.column width="5%"}
@@ -23,6 +22,5 @@ Coming soon!
 :::
 
 ::: {.column width="30%"}
-
 :::
 ::::::::
