@@ -12,6 +12,12 @@ website:
         text: The Master Collection
       - href: tenth_vol1.qmd
         text: 10th Anniversary EP
+  open-graph:
+    site-name: "music | phoenix"
+  site-url: "https://phoenixqdc.github.io/music"
+  page-footer: 
+    left: "phoenixqdc 2026"
+
 
 format:
   html:
@@ -24,4 +30,3 @@ format:
     smooth-scroll: true
 
 editor: visual
-
