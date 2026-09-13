@@ -2,6 +2,7 @@
 title: "Quindecim: The Master Collection"
 date: "2025"
 date-format: "YYYY"
+image: "/img/quindi_master_collection_cover.png"
 ---
 
 ![](images/clipboard-1398197130.png){width="350" fig-align="center"}

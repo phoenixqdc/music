@@ -3,6 +3,7 @@ title: "Quindecim 10th Anniversary EP"
 subtitle: "Volume 1"
 date: "2026"
 date-format: "YYYY"
+image: "/img/10thAnn_logo.png"
 ---
 
 ![](img/10thAnn_logo.png){width="350" fig-align="center"}
