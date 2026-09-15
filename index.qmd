@@ -6,7 +6,7 @@ Click on an album cover to learn more about each one.
 
 :::::::: columns
 ::: {.column width="30%"}
-[![](img/quindi_master_collection_cover.png)](mastercol.qmd)
+[![](img/quindi_master_collection_cover.png)](master-collection.qmd)
 :::
 
 ::: {.column width="5%"}

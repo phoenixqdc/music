@@ -12,7 +12,7 @@ image: "/img/10thAnn_logo.png"
 
 Ten years is an awfully long time for anything. Ten years is an *especially* long time for an entirely online group of people who initially met on a highly niche fanmade game, where similar groups were *not* known for their longevity (and instead were often known for harbouring actual monsters more than anything). It's incredibly weird to think about the fact that Quindi has persisted in that kind of context, and I wonder how many online circles or Discord servers *in general* even last this long.
 
-It also means that it's been ten years since I started writing themes for Quindi. [*The Master Collection*](mastercol.qmd) catalogs all of the major Quindi themes written over these ten years, and that alone ended up being a decent amount of work - two hours and 15 minutes of music across 45 tracks, spanning nearly 10 years of writing.
+It also means that it's been ten years since I started writing themes for Quindi. [*The Master Collection*](master-collection.qmd) catalogs all of the major Quindi themes written over these ten years, and that alone ended up being a decent amount of work - two hours and 15 minutes of music across 45 tracks, spanning nearly 10 years of writing.
 
 So why does this collection exist? Basically, I'm a huge sucker for re-imagined/re-interpreted music in games or series. Genshin, Pokemon Legends Arceus and Attack on Titan are three examples of games/series that do this amazingly well: they all feature central musical themes that are re-interpreted and brought back in exceedingly hype and clever ways, sometimes several years after their originals.
 
@@ -55,7 +55,7 @@ Given the track's history, it felt fitting to include it as the opening track of
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-The 10th anniversary version of [*All or Nothing*](https://phoenixqdc.github.io/music/mastercol.html#all-or-nothing-clyde) started with a really simple premise: if Clyde was a boss fight, and if the original *All or Nothing* was the soundtrack to phase one, what should phase two sound like?
+The 10th anniversary version of [*All or Nothing*](https://phoenixqdc.github.io/music/master-collection.html#all-or-nothing-clyde) started with a really simple premise: if Clyde was a boss fight, and if the original *All or Nothing* was the soundtrack to phase one, what should phase two sound like?
 
 I needed this track to be even *more* high-octane and hype than the original, and many of the changes in this version reflect that goal. This version of *All or Nothing* really tries to not let up with the energy all the way through until about 01:48 - which, yes, I intended to be a bit of a "main character fighting the boss has their moment reflecting" moment. I basically wanted this track to have an entire anime boss fight arc embedded in less than 3 minutes, power scaling and heroic comeback included. Nothing felt like it fit Clyde more than something like an epic boss fight.
 :::
@@ -81,7 +81,7 @@ I needed this track to be even *more* high-octane and hype than the original, an
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-*Raining Fury* as a general theme has had so many versions over the ten years: there are [three](https://phoenixqdc.github.io/music/mastercol.html#raining-fury-chell) [main](https://phoenixqdc.github.io/music/mastercol.html#raining-fury-ii-chell) [*Raining Fury*](https://phoenixqdc.github.io/music/mastercol.html#raining-fury-iii-chell) tracks and one piano version included in the *All There Ever Was* album, not to mention some once-off versions from way back in the day. All of these tracks, however, share one defining feature: they are all fast-paced, upbeat and thrash around.
+*Raining Fury* as a general theme has had so many versions over the ten years: there are [three](https://phoenixqdc.github.io/music/master-collection.html#raining-fury-chell) [main](https://phoenixqdc.github.io/music/master-collection.html#raining-fury-ii-chell) [*Raining Fury*](https://phoenixqdc.github.io/music/master-collection.html#raining-fury-iii-chell) tracks and one piano version included in the *All There Ever Was* album, not to mention some once-off versions from way back in the day. All of these tracks, however, share one defining feature: they are all fast-paced, upbeat and thrash around.
 
 For the 10th anniversary version of *Raining Fury*, I wanted to take things in a very different direction. I deliberately chose to wind down the intensity of the original theme, and instead imagine what *Raining Fury* would sound like if it were 'older' and more folk-esque - in a sense, to reflect a very different version of this theme after the passage of time. In this spirit, this 10th anniversary version is a medley of *Raining Fury I*, *II* and *III* and presents a more gentle, melodic take on *Raining Fury*.
 :::
@@ -107,7 +107,7 @@ For the 10th anniversary version of *Raining Fury*, I wanted to take things in a
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-I didn't realise that the original [*Dragonfire*](https://phoenixqdc.github.io/music/mastercol.html#dragonfire-brian) is surprisingly slow. I had always remembered it being decently fast, but listening back to it made me realise that it was maybe slower and more sparse than I would have liked. This describes how I partially feel about the original *Dragonfire* pretty well: a work that could have been greater had I picked up on these things at the time. This 10th Anniversary EP gave me a really neat chance to fix some of these issues, while also presenting a brand new version of *Dragonfire* after several years.
+I didn't realise that the original [*Dragonfire*](https://phoenixqdc.github.io/music/master-collection.html#dragonfire-brian) is surprisingly slow. I had always remembered it being decently fast, but listening back to it made me realise that it was maybe slower and more sparse than I would have liked. This describes how I partially feel about the original *Dragonfire* pretty well: a work that could have been greater had I picked up on these things at the time. This 10th Anniversary EP gave me a really neat chance to fix some of these issues, while also presenting a brand new version of *Dragonfire* after several years.
 
 I wanted to amplify several elements of the original when I made this version. In particular, I wanted to really lean into the 'bravado' of Brian and his OCs, especially when it came to dragons and Kamen Rider. Brian's love for these topics in particular is unashamedly loud and proud, and I needed to depict that with this version of his theme. The brass in this track was integral to making that larger-than-life sound happen.
 
@@ -135,7 +135,7 @@ Essentially, if I could make a track that fit with Brian comedically screaming a
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-This 10th anniversary version of [*After Dark*](https://phoenixqdc.github.io/music/mastercol.html#after-dark-kai) is one of the more radical reinterpretations of the entire collection, with a complete genre shift from laid-back jazz to fast bossa nova. This genre shift was a key factor in me deciding to go all-in on creating 10th anniversary versions of the themes, rather than just doing the odd one-off version.
+This 10th anniversary version of [*After Dark*](https://phoenixqdc.github.io/music/master-collection.html#after-dark-kai) is one of the more radical reinterpretations of the entire collection, with a complete genre shift from laid-back jazz to fast bossa nova. This genre shift was a key factor in me deciding to go all-in on creating 10th anniversary versions of the themes, rather than just doing the odd one-off version.
 
 How this new version came about: I was listening to the original *After Dark* and found myself inattentively tapping out a faster rhythm for it afterwards. Importantly, this little snippet would just *not* leave my head, which told me that I needed to actually do something with it. This rhythm eventually became the main building block of this version, which you hear in the guitar and piano. When I experimented with putting together a full band version I was a bit surprised at how well it worked, and the rest came together relatively easily after that. The new breakdown at 2:47 is one of my favourite changes to this theme.
 :::
@@ -161,9 +161,9 @@ How this new version came about: I was listening to the original *After Dark* an
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-This track was the first of this collection that I worked on. At first I had thought about just adding strings underneath the original [*Light from Shadow*](https://phoenixqdc.github.io/music/mastercol.html#light-from-shadow-shiro); I had actually done a version of this many years back, and so would have essentially just re-rendered that. But I started working on this idea around the same time that I experimented with the change to *After Dark* described above, which led to the idea of doing full re-interpretations/re-imaginations of Quindi themes to form anniversary versions. Once I decided to do that for *After Dark*, I knew I had to commit to changing this one as well.
+This track was the first of this collection that I worked on. At first I had thought about just adding strings underneath the original [*Light from Shadow*](https://phoenixqdc.github.io/music/master-collection.html#light-from-shadow-shiro); I had actually done a version of this many years back, and so would have essentially just re-rendered that. But I started working on this idea around the same time that I experimented with the change to *After Dark* described above, which led to the idea of doing full re-interpretations/re-imaginations of Quindi themes to form anniversary versions. Once I decided to do that for *After Dark*, I knew I had to commit to changing this one as well.
 
-[As I describe in *The Master Collection*](https://phoenixqdc.github.io/music/mastercol.html#shiro-of-the-wind-shiro), the original *Light from Shadow* is somewhat gloomy and sombre. So much time has passed since this original version, and I wanted this version to reflect something new. If I had to describe what this 10th anniversary version ended up on, it would be a sense of *contentedness* and peace, and some soft happiness. The piece more or less plays out the same way as the original, albeit with stylstic changes to make it lighter and more gentle, until the new material at 02:35. For me, this moment is where the piece really takes on a new life. Every time I listen to this moment I imagine something like stepping out of the woods into a clearing, or a bit of sun breaking through the clouds.
+[As I describe in *The Master Collection*](https://phoenixqdc.github.io/music/master-collection.html#shiro-of-the-wind-shiro), the original *Light from Shadow* is somewhat gloomy and sombre. So much time has passed since this original version, and I wanted this version to reflect something new. If I had to describe what this 10th anniversary version ended up on, it would be a sense of *contentedness* and peace, and some soft happiness. The piece more or less plays out the same way as the original, albeit with stylstic changes to make it lighter and more gentle, until the new material at 02:35. For me, this moment is where the piece really takes on a new life. Every time I listen to this moment I imagine something like stepping out of the woods into a clearing, or a bit of sun breaking through the clouds.
 :::
 ::::
 
@@ -187,7 +187,7 @@ This track was the first of this collection that I worked on. At first I had tho
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-[*Flawless Victory*](https://phoenixqdc.github.io/music/mastercol.html#flawless-victory-aries) was already in a pretty good place when I wrote it originally, so its inclusion in this collection is mainly because I wanted to play around with it even more. I really wanted to double down on the funk elements of this track - including making the brass punchier and adding even more groove to the rhythm section. The softer breakdown and subsequent build in the middle in particular is entirely new to this track, and all of the solos here were written as if I were improvising them: off the cuff and almost zero editing.
+[*Flawless Victory*](https://phoenixqdc.github.io/music/master-collection.html#flawless-victory-aries) was already in a pretty good place when I wrote it originally, so its inclusion in this collection is mainly because I wanted to play around with it even more. I really wanted to double down on the funk elements of this track - including making the brass punchier and adding even more groove to the rhythm section. The softer breakdown and subsequent build in the middle in particular is entirely new to this track, and all of the solos here were written as if I were improvising them: off the cuff and almost zero editing.
 
 There's a part of me that always thinks it would be so much fun to actually play on this track as a musician/performer. I was never a very good bassist back in the day but playing bass on funk tracks was always something that I got super into, and I think this piece would be the same.
 
@@ -215,7 +215,7 @@ The word "fun" appears a lot in my thoughts and descriptions of this theme, whic
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-When I wrote the original [*Dominus Noctis*](https://phoenixqdc.github.io/music/mastercol.html#dominus-noctis-xelia) for Xelia, I just *knew* that I had to come back and add to this track further down the line. It was too good of an idea to pass up working on further, and this collection gave me the perfect excuse to expand on it. Similar to Aries' *Flawless Victory*, this was a track that I was already pretty happy with but saw room to do more with the gothic/dark academia vibes that inspired the original.
+When I wrote the original [*Dominus Noctis*](https://phoenixqdc.github.io/music/master-collection.html#dominus-noctis-xelia) for Xelia, I just *knew* that I had to come back and add to this track further down the line. It was too good of an idea to pass up working on further, and this collection gave me the perfect excuse to expand on it. Similar to Aries' *Flawless Victory*, this was a track that I was already pretty happy with but saw room to do more with the gothic/dark academia vibes that inspired the original.
 
 There are *many* obvious changes here, such as the solo nylon guitar and slow introduction, the hits with the orchestra and choir at full blast in the middle, and the heavy metal breakdown near the end. Unlike some of the other 10th anniversary version tracks, though, I didn't really aim to present a *different* interpretation of the original theme with this version of *Dominus Noctis*. Rather, I wanted to do something that added more flair and elegance to the original, which I hope comes across in this 10th anniversary version.
 :::
@@ -241,7 +241,7 @@ There are *many* obvious changes here, such as the solo nylon guitar and slow in
 ::: {.callout-tip appearance="minimal" collapse="true"}
 #### Click here to expand
 
-I have said a [decent amount elsewhere](https://phoenixqdc.github.io/music/mastercol.html#komorebi-sol) about the meaning and personal significance of this theme. In this 10th anniversary version of *Komorebi* I wanted to build on the gentle, ethereal softness of the original while adding lots of polish. I included the main thematic material from Sol's second theme, [*The First Star in the Sky*](https://phoenixqdc.github.io/music/mastercol.html#the-first-star-in-the-sky-sol), as a small nod to how things have changed since 2018.
+I have said a [decent amount elsewhere](https://phoenixqdc.github.io/music/master-collection.html#komorebi-sol) about the meaning and personal significance of this theme. In this 10th anniversary version of *Komorebi* I wanted to build on the gentle, ethereal softness of the original while adding lots of polish. I included the main thematic material from Sol's second theme, [*The First Star in the Sky*](https://phoenixqdc.github.io/music/master-collection.html#the-first-star-in-the-sky-sol), as a small nod to how things have changed since 2018.
 
 My favourite part of the original was the guitar solo at the end. This solo returns in this version, and once again is my favourite part. I've always wanted this part of the theme to really *sing*, and soar above everything else; I think this version of the solo gets a bit closer to that.
 

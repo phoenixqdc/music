@@ -8,7 +8,7 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: mastercol.qmd
+      - href: master-collection.qmd
         text: The Master Collection
       - href: tenth_vol1.qmd
         text: 10th Anniversary EP
