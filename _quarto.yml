@@ -12,6 +12,8 @@ website:
         text: The Master Collection
       - href: tenth_vol1.qmd
         text: 10th Anniversary EP
+      - href: all-there-ever-was.qmd
+        text: All There Ever Was
   open-graph:
     site-name: "music | phoenix"
   site-url: "https://phoenixqdc.github.io/music"

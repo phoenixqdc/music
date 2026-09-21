@@ -5,7 +5,7 @@ date-format: "YYYY"
 image: "/img/quindi_master_collection_cover.png"
 ---
 
-![](images/clipboard-1398197130.png){width="350" fig-align="center"}
+![](img/quindi_master_collection_cover.png){width="350" fig-align="center"}
 
 ## Introduction
 
