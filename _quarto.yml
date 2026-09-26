@@ -6,8 +6,6 @@ website:
   title: "phoenix"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
       - href: master-collection.qmd
         text: The Master Collection
       - href: tenth_vol1.qmd

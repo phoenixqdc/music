@@ -25,7 +25,7 @@ Date: 2021
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 There's not a whole lot to be said about this first track other than that I hope it serves as a nice introduction to the album. Overtures in classical music traditionally served as precursors to larger bodies of work, but increasingly also referred to standalone pieces that could be performed as general introductions to concerts. While *Overture* in this album is also meant to be a sort of thematic introduction to the album - the second half of this track is thematically the same as the album's namesake - it is hardly the big introduction that classical or concert overtures tend to be. If anything it's quite the opposite, but I think for that reason it serves as a fine enough introduction to the rest of this album.
 :::
@@ -51,7 +51,7 @@ Date: 2012
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 I was and continue to be a bit embarrassed about including this track in this album. *Lacrimae* was the first work for piano that I ever wrote, and the second piece I ever composed (the first piece was worse but may end up on this site eventually). I wrote *Lacrimae* when I was *15* (!!) for my high school music class, which is incredibly cringe.
 
@@ -81,7 +81,7 @@ Date: 2016 (original), 2020
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 This is a solo piano arrangement of [*Raining Fury I*](https://phoenixqdc.github.io/music/master-collection.html#raining-fury-chell). This is one of the many iterations and versions of *Raining Fury* that have existed over the years, but this version remains relatively faithful to the original. Having never been a very accomplished pianist myself, I'm not actually sure how playable this track is - I tried to make it at least appear and sound plausible for human hands, but I can never be fully sure. I don't expect every work that I make to be translatable to human performers one-to-one, but the point of this album was to write for one instrument...
 :::
@@ -107,7 +107,7 @@ Date: 2021
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 The original [*Light from Shadow*](https://phoenixqdc.github.io/music/master-collection.html#light-from-shadow-shiro) was a theme written for solo piano, and drew surprisingly strong emotional reactions from some people when I first shared it around. For that reason alone, I simply couldn't look past including a version of this theme when putting this collection together. However, as much as I could have included the original as is, at the time I thought that it would be more meaningful to present the piece in a new light by drawing upon one of my biggest inspirations in my early days of music writing - the music of Joe Hisaishi and the Ghibli film soundtracks. *Light from Shadows* and many of these other current works wouldn't exist without Joe Hisaishi's phenomenal work.
 
@@ -135,7 +135,7 @@ Date: 2018
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 The name *Under the Same Moon* gives away a lot of what this piece is about. I have always interpreted this piece and its title as having two layers. The first layer is about a specific kind of loneliness; it is about feeling just a bit too far away from someone, and wanting to be closer to them. I think this is a feeling that many people have experience with, and if not can still instinctively relate to or understand.
 
@@ -163,7 +163,7 @@ Date: 2017
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 If you are reading these notes in linear order, it may be obvious by now that a lot of my non-theme music is personally inspired or driven. *Ghost Heart* is maybe one of the best examples of this.
 
@@ -193,7 +193,7 @@ Date: 2021
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 *Dreams of the Stars Above* is Daisy's theme, which is also included in [*The Master Collection*](https://phoenixqdc.github.io/music/master-collection.html#dreams-of-the-stars-above-daisy). This track is almost a one-for-one replica of the original theme, just arranged for two hands on a single piano. Unlike some of the other arrangements on this album, this theme was already half-piano so it was fairly easy to translate into a solo piano format. The main challenge for this arrangement was trying to capture the interlocking string lines in the first half of the original piece, but I think I kept enough to retain the essence of the original.
 :::
@@ -219,7 +219,7 @@ Date: 2021
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 *Arashi*, which means "storm" in Japanese, is a bit of an outlier on this album. Although there are a number of pieces that are original works not directly written for/about Quindis, most of them are still connected to either Quindi or me in some way. *Arashi,* however, is truly a standalone piece that has zero connection with either Quindi or me. It was the result of basically experimenting with a specific musical scale and seeing if I could come up with something interesting.
 
@@ -247,9 +247,9 @@ Date: 2021 (revised 2025)
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
-I didn't grow up with The Muppets, so I didn't discover this song until much later in life. I'm not even sure how I discovered it - I have a feeling I found a cover version first before I even knew it was from The Muppets - but I remember loving the track instantly. I particularly love the line "Who said that every wish / Would be heard and answered / When wished on the morning star? - I just think it's a pretty beautiful line.
+I didn't grow up with The Muppets, so I didn't discover this song until much later in life. I'm not even sure how I discovered it - I have a feeling I found a cover version first before I even knew it was from The Muppets - but I remember loving the track instantly. I particularly love the line "Who said that every wish / Would be heard and answered / When wished on the morning star?" - I just think it's a pretty beautiful line.
 
 The original 2021 version of this album had a very different version of this track. I hated what I did with it - it really trudged along in an ugly way and I skipped the entire second verse for some reason, which includes the very lines described above! So when I came around to making the *Remastered* edition I completely rearranged this piece from scratch. I'm much happier with this version.
 :::
@@ -275,7 +275,7 @@ Date: 2018 (original)
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 *Komorebi* is [Sol's theme](https://phoenixqdc.github.io/music/master-collection.html#komorebi-sol). This version is a fairly faithful arrangement of the original track and unfolds in much the same way. I was a bit surprised at how well it translated to solo piano, especially because the track was originally built using layers and layers of different sounds and instruments. I still really like this theme, though, and always enjoy coming back to it in many forms - there's not much else I can add here.
 :::
@@ -301,7 +301,7 @@ Date: 2017
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 In some ways, *A Sunset We Shared* is a spiritual prequel to *Ghost Heart*. This is another track where the title is fairly literal. The inspiration for this track was a moment where I was sitting with an old friend (the same one in *Ghost Heart*) and we just... talked for hours and hours and hours, about anything and everything. We were in slightly different timezones, but we would have started in the evening (i.e. when the sun was setting for them) and finished *well* into the night.
 
@@ -329,7 +329,7 @@ Date: 2016 (original) revised 2021
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 Although I didn't originally intend this, I think *Among the Stars* essentially sits as an epilogue or conclusion to *Ghost Heart*. Yes, it was another piece that was originally personally motivated, and yes the original was also a product of its time - two overarching concepts that I think pervade half of this album, maybe against my better judgement.
 
@@ -359,7 +359,7 @@ Date: 2020
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 I'm not really sure what to say here about this theme that I haven't already said in [*The Master Collection*](https://phoenixqdc.github.io/music/master-collection.html#all-there-ever-was-phoenix). That being said, I find it a little interesting that I ended up writing a solo piano theme for myself, despite tending to write much more elaborate themes for just about everybody else. I think this goes back to the dilemma I described with [*Ascension*](https://phoenixqdc.github.io/music/master-collection.html#ascension-phoenix) where I really just don't know how to write themes about myself. Maybe I will figure this out one day...
 :::
@@ -385,11 +385,11 @@ Date: 2020
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 I'm not embarrassed to admit that Clannad is one of the only shows that has ever made me cry - and not only did I cry but I *bawled*. Granted, I watched it while I was in a bit of a touchy state but Clannad humbled me *real* quick in a way that no show had ever done (and still hasn't really, with one exception).
 
-The flagship song and central musical theme of Clannad is *Dango Daikazoku*. *Chiisana Te No Hira* (小さなてのひら), which translates to *Palm of a Tiny Hand*, is a variant on *Dango Daikazoku* that appears in one specific part of Clannad. I won't divulge any spoliers from the story - this is one series that you really do have to go into completely blind - but this track appears at such a pivotal moment that it left a really strong impression on me. This piece is an arrangement of that song for solo piano and cello, an instrument that I adore the sound of.
+The flagship song and central musical theme of Clannad is *Dango Daikazoku*. *Chiisana Te No Hira* (小さなてのひら), which translates to *Palm of a Tiny Hand*, is a variant on *Dango Daikazoku* that appears in one specific part of Clannad. I won't divulge any spoliers from the story - this is one series that you really do have to go into completely blind - but this track appears at such a pivotal moment that it left a really strong impression on me. This piece is an arrangement of that song for solo piano and cello, an instrument that I adore the s
 :::
 ::::
 
@@ -413,7 +413,7 @@ Date: 2021
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 I have been playing Genshin for 5 years and still play daily. One of the reasons I love this game is the OST, which to me is nothing short of incredible. I am *constantly* floored by what Hoyo-Mix create and can only dream of writing music as impressive as the Genshin OST. I think the main themes for [Natlan](https://www.youtube.com/watch?v=TyCB25oXUA4&list=RDTyCB25oXUA4&start_radio=1&pp=ygUUZ2Vuc2hpbiBuYXRsYW4gdGhlbWWgBwE%3D), [Nod-Krai](https://www.youtube.com/watch?v=RuXa_yxZMGI&list=RDRuXa_yxZMGI&start_radio=1&pp=ygUWZ2Vuc2hpbiBub2Qta3JhaSB0aGVtZaAHAQ%3D%3D) and [Snezhnaya](https://youtu.be/jioWKZAnUw0?si=FNrGpCSqTajeljfy) are perfect examples of how *magical* the Genshin soundtrack is as a whole. Hoyoverse really can be a music company with a game on the side.
 
@@ -441,7 +441,7 @@ Date: 2025
 ::::::: columns
 :::: {.column width="60%"}
 ::: {.callout-tip appearance="minimal" collapse="true"}
-#### Click here to expand
+#### About this track
 
 This version of *Among the Stars* features a string quartet with the piano. The cello gets special love in this version - I wanted to create a tender duet moment between the cello and the piano in the mid-section when it comes in as a solo.
 
