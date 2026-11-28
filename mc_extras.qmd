@@ -1,0 +1,255 @@
+---
+title: "Quindecim: The Master Collection (Extras)"
+subtitle: "Volume 1"
+date: "2026"
+date-format: "YYYY"
+image: "/img/MC_Extras_cover.png"
+---
+
+![](img/MC_Extras_cover.png){fig-align="center" width="350"}
+
+### Introduction
+
+I have written what feels like many themes, as evidenced by *Quindecim: The Master Collection*. I don't think it would come as a huge surprise to anyone if I say that there have been many *more* themes over the years that did not make the final cut for *The Master Collection*.
+
+Still, I thought it was a small shame that many of these tracks were just sitting in my files. Yes, it was a bit awkward to revisit some of them but I figured it would be better to at least re-canonise them (for want of a better phrase), than to just have them sitting deep within my Onedrive doing nothing.
+
+------------------------------------------------------------------------
+
+### Requiem
+
+Date: 2016
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+This piece was written around the time I was learning about harmany and counterpoint in music. It was basically an exercise in writing four-part harmony, and one that I just ended up dragging out a bit further.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235798%3Fsecret_token%3Ds-fepqkdo4HTk&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/requiem-2016-1/s-fepqkdo4HTk" title="Requiem (2016)" target="_blank" style="color: #cccccc; text-decoration: none;">Requiem (2016)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### Artisan
+
+Date: 2016
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+This theme was written very early on, for someone whose general concept revolved heavily around art and design, It was also written at a time where I was very clearly quite naive about jazz in general.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235780%3Fsecret_token%3Ds-GTJWcvV1BF1&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/artisan-2016-2/s-GTJWcvV1BF1" title="Artisan (2016)" target="_blank" style="color: #cccccc; text-decoration: none;">Artisan (2016)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### 12D3
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+*Raining Fury* as a general theme has had so many versions over the ten years: there are [three](https://phoenixqdc.github.io/music/master-collection.html#raining-fury-chell) [main](https://phoenixqdc.github.io/music/master-collection.html#raining-fury-ii-chell) [*Raining Fury*](https://phoenixqdc.github.io/music/master-collection.html#raining-fury-iii-chell) tracks and one piano version included in the *All There Ever Was* album, not to mention some once-off versions from way back in the day. All of these tracks, however, share one defining feature: they are all fast-paced, upbeat and thrash around.
+
+For the 10th anniversary version of *Raining Fury*, I wanted to take things in a very different direction. I deliberately chose to wind down the intensity of the original theme, and instead imagine what *Raining Fury* would sound like if it were 'older' and more folk-esque - in a sense, to reflect a very different version of this theme after the passage of time. In this spirit, this 10th anniversary version is a medley of *Raining Fury I*, *II* and *III* and presents a more gentle, melodic take on *Raining Fury*.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235810%3Fsecret_token%3Ds-fyj7otf8jFj&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/12d3-2016-3/s-fyj7otf8jFj" title="12D3 (2016)" target="_blank" style="color: #cccccc; text-decoration: none;">12D3 (2016)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### Dragonfire (10th Anniversary Version)
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+I didn't realise that the original [*Dragonfire*](https://phoenixqdc.github.io/music/master-collection.html#dragonfire-brian) is surprisingly slow. I had always remembered it being decently fast, but listening back to it made me realise that it was slower and more sparse than I would have liked. My surprise and slight dismay describes how I partially feel about the original *Dragonfire* pretty well: a work that *could* have been better had I picked up on things like its slow speed at the time. This 10th Anniversary EP gave me a chance to fix some of these issues, while also presenting a brand new version of *Dragonfire* after several years.
+
+I wanted to amplify several elements of the original when I made this version. In particular, I wanted to really lean into the 'bravado' of Brian and his OCs, especially when it came to dragons and Kamen Rider. Brian's love for these topics in particular is unashamedly loud and proud, and I needed to depict that with this version of his theme. The brass in this track was integral to making that larger-than-life sound happen.
+
+Essentially, if I could make a track that fit with Brian comedically screaming about dragons I knew I had succeeded.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235807%3Fsecret_token%3Ds-ApLbMsDl0SF&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/purple-moon-ii-2017-4/s-ApLbMsDl0SF" title="Purple Moon II (2017)" target="_blank" style="color: #cccccc; text-decoration: none;">Purple Moon II (2017)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### After Dark (10th Anniversary Version)
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+This 10th anniversary version of [*After Dark*](https://phoenixqdc.github.io/music/master-collection.html#after-dark-kai) is one of the more radical reinterpretations of the entire collection, with a complete genre shift from laid-back jazz to fast bossa nova. This genre shift was a key factor in me deciding to go all-in on creating 10th anniversary versions of the themes, rather than just doing the odd one-off version.
+
+How this new version came about: I was listening to the original *After Dark* and found myself inattentively tapping out a faster rhythm for it afterwards. Importantly, this little snippet would just *not* leave my head, which told me that I needed to actually do something with it. This rhythm eventually became the main building block of this version, which you hear in the guitar and piano. When I experimented with putting together a full band version I was a bit surprised at how well it worked, and the rest came together relatively easily after that. The new breakdown at 2:47 is one of my favourite changes to this theme.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235783%3Fsecret_token%3Ds-gmt36iBpX8X&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/untitled-1-2016-5/s-gmt36iBpX8X" title="Untitled 1 (2016)" target="_blank" style="color: #cccccc; text-decoration: none;">Untitled 1 (2016)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### Light from Shadow (10th Anniversary Version)
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+This track was the first of this collection that I worked on. At first I had thought about just adding strings underneath the original [*Light from Shadow*](https://phoenixqdc.github.io/music/master-collection.html#light-from-shadow-shiro); I had actually done a version of this many years back, and so would have essentially just re-rendered that. But I started working on this idea around the same time that I experimented with the change to *After Dark* described above, which led to the idea of doing full re-interpretations/re-imaginations of Quindi themes to form anniversary versions. Once I decided to do that for *After Dark*, I knew I had to commit to changing this one as well.
+
+[As I describe in *The Master Collection*](https://phoenixqdc.github.io/music/master-collection.html#shiro-of-the-wind-shiro), the original *Light from Shadow* is somewhat gloomy and sombre. So much time has passed since this original version, and I wanted this version to reflect something new. If I had to describe what this 10th anniversary version ended up on, it would be a sense of *contentedness* and peace, and some soft happiness. The piece more or less plays out the same way as the original, albeit with stylstic changes to make it lighter and more gentle, until the new material at 02:35. For me, this moment is where the piece really takes on a new life. Every time I listen to this moment I imagine something like stepping out of the woods into a clearing, or a bit of sun breaking through the clouds.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235777%3Fsecret_token%3Ds-pdEf5UIO1Ba&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/rising-2016-6/s-pdEf5UIO1Ba" title="Rising (2016)" target="_blank" style="color: #cccccc; text-decoration: none;">Rising (2016)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### Flawless Victory (10th Anniversary Version)
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+[*Flawless Victory*](https://phoenixqdc.github.io/music/master-collection.html#flawless-victory-aries) was already in a pretty good place when I wrote it originally, so its inclusion in this collection is mainly because I wanted to play around with it even more. I really wanted to double down on the funk elements of this track - including making the brass punchier and adding even more groove to the rhythm section. The softer breakdown and subsequent build in the middle in particular is entirely new to this track, and all of the solos here were written as if I were improvising them: off the cuff and almost zero editing.
+
+There's a part of me that always thinks it would be so much fun to actually play on this track as a musician/performer. I was never a very good bassist back in the day but playing bass on funk tracks was always something that I got super into, and I think this piece would be the same.
+
+The word "fun" appears a lot in my thoughts and descriptions of this theme, which is no coincidence or mistake. I always wanted Aries' theme to be *fun* because she herself is such a fun and delightful person to be around. I hope this new version gets closer to that goal.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235789%3Fsecret_token%3Ds-kEVHV9skeXw&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/footsteps-in-the-snow-20162023-7/s-kEVHV9skeXw" title="Footsteps in the Snow (2016/2023)" target="_blank" style="color: #cccccc; text-decoration: none;">Footsteps in the Snow (2016/2023)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### Dominus Noctis (10th Anniversary Version)
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+When I wrote the original [*Dominus Noctis*](https://phoenixqdc.github.io/music/master-collection.html#dominus-noctis-xelia) for Xelia, I just *knew* that I had to come back and add to this track further down the line. It was too good of an idea to pass up working on further, and this collection gave me the perfect excuse to expand on it. Similar to Aries' *Flawless Victory*, this was a track that I was already pretty happy with but saw room to do more with the gothic/dark academia vibes that inspired the original.
+
+There are *many* obvious changes here, such as the solo nylon guitar and slow introduction, the hits with the orchestra and choir at full blast in the middle, and the heavy metal breakdown near the end. Unlike some of the other 10th anniversary version tracks, though, I didn't really aim to present a *different* interpretation of the original theme with this version of *Dominus Noctis*. Rather, I wanted to do something that added more flair and elegance to the original, which I hope comes across in this 10th anniversary version.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123235795%3Fsecret_token%3Ds-RlWa5JyQ2sW&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/rise-of-the-phoenix-2017-8/s-RlWa5JyQ2sW" title="Rise of the Phoenix (2017)" target="_blank" style="color: #cccccc; text-decoration: none;">Rise of the Phoenix (2017)</a></div>
+```
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+### Komorebi (10th Anniversary Version)
+
+::::::: columns
+:::: {.column width="60%"}
+::: {.callout-tip appearance="minimal" collapse="true"}
+#### About this track
+
+I have said a [decent amount elsewhere](https://phoenixqdc.github.io/music/master-collection.html#komorebi-sol) about the meaning and personal significance of this theme. In this 10th anniversary version of *Komorebi* I wanted to build on the gentle, ethereal softness of the original while adding lots of polish. I included the main thematic material from Sol's second theme, [*The First Star in the Sky*](https://phoenixqdc.github.io/music/master-collection.html#the-first-star-in-the-sky-sol), as a small nod to how things have changed since 2018.
+
+My favourite part of the original was the guitar solo at the end. This solo returns in this version, and once again is my favourite part. I've always wanted this part of the theme to really *sing*, and soar above everything else; I think this version of the solo gets a bit closer to that.
+
+A random aside: the original *Komorebi* was written in Guitar Pro 6. Somewhere along the way from GP6 to GP8 (which I use now), the rendering engine changed and now the audio in the original GP6 file for *Komorebi* renders completely differently. As a result, I can't render the original track with its original sounds anymore. Another minor reason for me to do a 10th anniversary version of this track was to have an updated version of the score that would render properly.
+:::
+::::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="30%"}
+```{=html}
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2123240106%3Fsecret_token%3Ds-pzwx1qaLYYA&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/phoenixqdc" title="Phoenix" target="_blank" style="color: #cccccc; text-decoration: none;">Phoenix</a> · <a href="https://soundcloud.com/phoenixqdc/wraith-2016/s-pzwx1qaLYYA" title="Wraith (2016)" target="_blank" style="color: #cccccc; text-decoration: none;">Wraith (2016)</a></div>
+```
+:::
+:::::::
