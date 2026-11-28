@@ -25,3 +25,25 @@ Click on an album cover to learn more about each one.
 [![](img/AllThereEverWas.png)](all-there-ever-was.qmd)
 :::
 ::::::::
+
+:::::::: columns
+::: {.column width="30%"}
+[![](img/MC_Extras_cover.png)](mc_extras.qmd)
+:::
+
+::: {.column width="5%"}
+<!--empty-->
+:::
+
+::: {.column width="30%"}
+
+:::
+
+::: {.column width="5%"}
+<!--empty-->
+:::
+
+::: {.column width="30%"}
+
+:::
+::::::::
