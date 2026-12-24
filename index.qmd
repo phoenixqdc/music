@@ -22,13 +22,13 @@ Click on an album cover to learn more about each one.
 :::
 
 ::: {.column width="30%"}
-[![](img/AllThereEverWas.png)](all-there-ever-was.qmd)
+[![](img/10thanni_Vol2_logo.png)](tenth_vol2.qmd)
 :::
 ::::::::
 
 :::::::: columns
 ::: {.column width="30%"}
-[![](img/MC_Extras_cover.png)](mc_extras.qmd)
+[![](img/AllThereEverWas.png)](all-there-ever-was.qmd)
 :::
 
 ::: {.column width="5%"}
@@ -36,7 +36,7 @@ Click on an album cover to learn more about each one.
 :::
 
 ::: {.column width="30%"}
-
+[![](img/MC_Extras_cover.png)](mc_extras.qmd)
 :::
 
 ::: {.column width="5%"}

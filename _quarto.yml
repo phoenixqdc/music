@@ -8,8 +8,13 @@ website:
     left:
       - href: master-collection.qmd
         text: The Master Collection
-      - href: tenth_vol1.qmd
-        text: 10th Anniversary EP
+      - text: "10th Anniversary EPs"
+        menu:
+        
+        - href: tenth_vol1.qmd
+          text: Volume I
+        - href: tenth_vol2.qmd
+          text: Volume II
       - href: all-there-ever-was.qmd
         text: All There Ever Was
   open-graph:
